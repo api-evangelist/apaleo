@@ -1,4 +1,4 @@
-# apaleo
+# Apaleo
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ apaleo is an API-first cloud hotel property-management system (PMS) and platform
 
 **Areas:** Hospitality · PMS · Property Management · Hotels · API-First
 
-## apaleo on APIs.io
+## Apaleo on APIs.io
 
-Everything profiled for apaleo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apaleo/](https://apis.io/providers/apaleo/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Apaleo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apaleo/](https://apis.io/providers/apaleo/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (13)
 
@@ -86,11 +86,17 @@ Everything profiled for apaleo is published on APIs.io rather than in this repos
 - [apaleo Reservation API](https://apis.io/apis/apaleo/apaleo-reservation-api/) — The Reservation API from apaleo — 6 operation(s) for reservation.
 - [apaleo Reservation Actions API](https://apis.io/apis/apaleo/apaleo-reservationactions-api/) — The ReservationActions API from apaleo — 19 operation(s) for reservationactions.
 - [apaleo Types API](https://apis.io/apis/apaleo/apaleo-types-api/) — The Types API from apaleo — 2 operation(s) for types.
-- [apaleo Payment Account API](https://apis.io/apis/apaleo/apaleo-payment-account-api/) — The Payment Account API from apaleo, for payment account.
+- [Apaleo Payment Account API](https://apis.io/apis/apaleo/apaleo-payment-account-api/) — The Payment Account API from Apaleo — 8 operation(s) for payment account.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Apaleo Webhooks](https://apis.io/asyncapis/apaleo/apaleo-webhooks/)
 
 #### MCP servers (1)
 
@@ -102,7 +108,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [apaleo Agentic Access](https://apis.io/agentic-access/apaleo/apaleo-agentic-access/)
+- [Apaleo Agentic Access](https://apis.io/agentic-access/apaleo/apaleo-agentic-access/)
 
 #### JSON Schema (57)
 
@@ -157,38 +163,38 @@ Postman and Open Collection request collections.
 
 Spectral rulesets for the provider's contracts.
 
-- [apaleo API Rules](https://apis.io/rules/apaleo/apaleo-rules/)
+- [Apaleo API Rules](https://apis.io/rules/apaleo/apaleo-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [apaleo Authentication](https://apis.io/security/apaleo/apaleo-authentication/)
-- [apaleo Domain Security](https://apis.io/security/apaleo/apaleo-domain-security/)
+- [Apaleo Authentication](https://apis.io/security/apaleo/apaleo-authentication/)
+- [Apaleo Domain Security](https://apis.io/security/apaleo/apaleo-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [apaleo Scopes](https://apis.io/scopes/apaleo/apaleo-scopes/)
+- [Apaleo Scopes](https://apis.io/scopes/apaleo/apaleo-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [apaleo Plans Pricing](https://apis.io/plans/apaleo/apaleo-plans-pricing/)
+- [Apaleo Plans Pricing](https://apis.io/plans/apaleo/apaleo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [apaleo Rate Limits](https://apis.io/rate-limits/apaleo/apaleo-rate-limits/)
+- [Apaleo Rate Limits](https://apis.io/rate-limits/apaleo/apaleo-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [apaleo Finops](https://apis.io/finops/apaleo/apaleo-finops/)
+- [Apaleo Finops](https://apis.io/finops/apaleo/apaleo-finops/)
 
 ## Where to find this API
 
@@ -252,7 +258,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for apaleo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Apaleo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
