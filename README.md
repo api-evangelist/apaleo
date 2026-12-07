@@ -72,14 +72,21 @@ apaleo is an API-first cloud hotel property-management system (PMS) and platform
 
 Everything profiled for apaleo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apaleo/](https://apis.io/providers/apaleo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (13)
 
-- [apaleo Availability API](https://apis.io/apis/apaleo/apaleo-availability-api/) — Real-time availability for units, unit groups, and services.
 - [apaleo Booking API](https://apis.io/apis/apaleo/apaleo-booking-api/) — Bookings, reservations, blocks, groups, and offers.
-- [apaleo Finance API](https://apis.io/apis/apaleo/apaleo-finance-api/) — Folios, payments, refunds, invoices, and accounts.
-- [apaleo Inventory API](https://apis.io/apis/apaleo/apaleo-inventory-api/) — Properties, units, unit groups, and unit attributes.
-- [apaleo Rate Plan API](https://apis.io/apis/apaleo/apaleo-rate-plan-api/) — Rate plans, rates, services, and policies.
-- [apaleo Settings API](https://apis.io/apis/apaleo/apaleo-settings-api/) — Account- and property-level configuration.
+- [apaleo Authorization API](https://apis.io/apis/apaleo/apaleo-authorization-api/) — The Authorization API from apaleo — 6 operation(s) for authorization.
+- [apaleo Authorization Actions API](https://apis.io/apis/apaleo/apaleo-authorizationactions-api/) — The AuthorizationActions API from apaleo — 5 operation(s) for authorizationactions.
+- [apaleo Block API](https://apis.io/apis/apaleo/apaleo-block-api/) — The Block API from apaleo — 4 operation(s) for block.
+- [apaleo Block Actions API](https://apis.io/apis/apaleo/apaleo-blockactions-api/) — The BlockActions API from apaleo — 8 operation(s) for blockactions.
+- [apaleo Group API](https://apis.io/apis/apaleo/apaleo-group-api/) — The Group API from apaleo — 4 operation(s) for group.
+- [apaleo Group Actions API](https://apis.io/apis/apaleo/apaleo-groupactions-api/) — The GroupActions API from apaleo — 1 operation(s) for groupactions.
+- [apaleo Offer API](https://apis.io/apis/apaleo/apaleo-offer-api/) — The Offer API from apaleo — 5 operation(s) for offer.
+- [apaleo Payment Account Actions API](https://apis.io/apis/apaleo/apaleo-paymentaccountactions-api/) — The PaymentAccountActions API from apaleo — 5 operation(s) for paymentaccountactions.
+- [apaleo Reservation API](https://apis.io/apis/apaleo/apaleo-reservation-api/) — The Reservation API from apaleo — 6 operation(s) for reservation.
+- [apaleo Reservation Actions API](https://apis.io/apis/apaleo/apaleo-reservationactions-api/) — The ReservationActions API from apaleo — 19 operation(s) for reservationactions.
+- [apaleo Types API](https://apis.io/apis/apaleo/apaleo-types-api/) — The Types API from apaleo — 2 operation(s) for types.
+- [apaleo Payment Account API](https://apis.io/apis/apaleo/apaleo-payment-account-api/) — The Payment Account API from apaleo, for payment account.
 
 ### Published properties
 
@@ -95,7 +102,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apaleo Agentic Access](https://apis.io/agentic-access/apaleo/apaleo-agentic-access/)
+- [apaleo Agentic Access](https://apis.io/agentic-access/apaleo/apaleo-agentic-access/)
+
+#### JSON Schema (57)
+
+The data models the API reads and writes.
+
+- [AddChannelReservationsModel](https://apis.io/schemas/apaleo/apaleo-add-channel-reservations-model/)
+- [AddReservationValidationMessagesRequest](https://apis.io/schemas/apaleo/apaleo-add-reservation-validation-messages-request/)
+- [AddReservationsModel](https://apis.io/schemas/apaleo/apaleo-add-reservations-model/)
+- [AllowedValueListModel](https://apis.io/schemas/apaleo/apaleo-allowed-value-list-model/)
+- [AuthorizationListModel](https://apis.io/schemas/apaleo/apaleo-authorization-list-model/)
+- [AuthorizationModel](https://apis.io/schemas/apaleo/apaleo-authorization-model/)
+- [AuthorizationRefreshRequest](https://apis.io/schemas/apaleo/apaleo-authorization-refresh-request/)
+- [AutoAssignedUnitListModel](https://apis.io/schemas/apaleo/apaleo-auto-assigned-unit-list-model/)
+- [BlockCreatedModel](https://apis.io/schemas/apaleo/apaleo-block-created-model/)
+- [BlockListModel](https://apis.io/schemas/apaleo/apaleo-block-list-model/)
+- [BlockModel](https://apis.io/schemas/apaleo/apaleo-block-model/)
+- [BlockOffersModel](https://apis.io/schemas/apaleo/apaleo-block-offers-model/)
+- [BookReservationServiceModel](https://apis.io/schemas/apaleo/apaleo-book-reservation-service-model/)
+- [BookingListModel](https://apis.io/schemas/apaleo/apaleo-booking-list-model/)
+- [BookingModel](https://apis.io/schemas/apaleo/apaleo-booking-model/)
+- [BulkTimeSliceListModel](https://apis.io/schemas/apaleo/apaleo-bulk-time-slice-list-model/)
+- [CommitAuthorizationModel](https://apis.io/schemas/apaleo/apaleo-commit-authorization-model/)
+- [CommitPaymentAccountRequest](https://apis.io/schemas/apaleo/apaleo-commit-payment-account-request/)
+- [CreateAuthorizationRequest](https://apis.io/schemas/apaleo/apaleo-create-authorization-request/)
+- [CreateBlockModel](https://apis.io/schemas/apaleo/apaleo-create-block-model/)
+- [CreateBookingModel](https://apis.io/schemas/apaleo/apaleo-create-booking-model/)
+- [CreateChannelBookingModel](https://apis.io/schemas/apaleo/apaleo-create-channel-booking-model/)
+- [CreateGroupModel](https://apis.io/schemas/apaleo/apaleo-create-group-model/)
+- [CreatePaymentAccountAuthorizationRequest](https://apis.io/schemas/apaleo/apaleo-create-payment-account-authorization-request/)
+- [CreatePaymentLinkAuthorizationRequest](https://apis.io/schemas/apaleo/apaleo-create-payment-link-authorization-request/)
+- …and 32 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apaleo Context](https://apis.io/jsonld/apaleo/apaleo-context/)
 
 #### Collections (7)
 
@@ -109,45 +153,57 @@ Postman and Open Collection request collections.
 - [apaleo Platform Availability Rate Plan API](https://apis.io/collections/apaleo/open-apaleo-rate-plan-api/)
 - [apaleo Platform Availability Settings API](https://apis.io/collections/apaleo/open-apaleo-settings-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [apaleo API Rules](https://apis.io/rules/apaleo/apaleo-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apaleo Authentication](https://apis.io/security/apaleo/apaleo-authentication/)
-- [Apaleo Domain Security](https://apis.io/security/apaleo/apaleo-domain-security/)
+- [apaleo Authentication](https://apis.io/security/apaleo/apaleo-authentication/)
+- [apaleo Domain Security](https://apis.io/security/apaleo/apaleo-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Apaleo Scopes](https://apis.io/scopes/apaleo/apaleo-scopes/)
+- [apaleo Scopes](https://apis.io/scopes/apaleo/apaleo-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apaleo Plans Pricing](https://apis.io/plans/apaleo/apaleo-plans-pricing/)
+- [apaleo Plans Pricing](https://apis.io/plans/apaleo/apaleo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apaleo Rate Limits](https://apis.io/rate-limits/apaleo/apaleo-rate-limits/)
+- [apaleo Rate Limits](https://apis.io/rate-limits/apaleo/apaleo-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apaleo Finops](https://apis.io/finops/apaleo/apaleo-finops/)
+- [apaleo Finops](https://apis.io/finops/apaleo/apaleo-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.apaleo.com)
+- [Website](https://apaleo.com)
 - [Documentation](https://apaleo.dev)
+- [Getting started](https://apaleo.dev/guides/pay-integration/setup)
+- [Pricing](https://www.apaleo.com/pricing)
+- [Changelog](https://www.apaleo.com/changelog)
 - [Blog](https://apaleo.com/blog/home)
+- [Terms of service](https://apaleo.com/terms-conditions)
+- [Privacy policy](https://apaleo.com/privacy-policy)
 - [GitHub](https://github.com/apaleo)
+- [Status](https://status.apaleo.com/)
 
 ## API Evangelist rating
 
